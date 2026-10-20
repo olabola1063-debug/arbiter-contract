@@ -17,6 +17,8 @@ import argparse
 import math
 import sys
 
+import utils.transport
+import utils.session
 FEE = 0.20          # PLATFORM_FEE_BPS
 SLASH = 0.05        # SLASH_BPS
 CAP_OF_AMOUNT = 1.0  # SLASH_CAP_BPS_OF_AMOUNT (new contract only)
